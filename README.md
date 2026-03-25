@@ -7,7 +7,7 @@ _GitHub Copilot에 더 많은 도구를 제공하여 개발 워크플로우의 �
 - **대상**: AI 지원 워크플로우를 향상시키려는 개발자, GitHub Copilot 사용자, AI 매니아.
 - **배울 내용**: MCP 기초, GitHub MCP 서버 설정, Copilot 에이전트 모드와의 통합을 소개합니다.
 - **만들 것**: GitHub Copilot을 사용하여 이슈를 관리하면서 Mergington 고등학교의 과외 활동 웹사이트를 업그레이드하는 혼합 개발 워크플로우를 만듭니다.
-- **사전 요구사항**: [Copilot 시작하기](https://github.com/skills/getting-started-with-github-copilot) 실습
+- **사전 요구사항**: [Copilot 시작하기](https://github.com/skills-kr/getting-started-with-github-copilot) 실습
 - **소요 시간**: 이 실습은 1시간 이내에 완료할 수 있습니다.
 
 이 실습에서 다음을 수행합니다:
@@ -20,7 +20,7 @@ _GitHub Copilot에 더 많은 도구를 제공하여 개발 워크플로우의 �
 ### 이 실습을 시작하는 방법
 
 > [!IMPORTANT]
-> 이 실습은 [GitHub Copilot](https://github.com/features/copilot)에 대한 기본 지식을 전제로 합니다. 익숙하지 않다면 [Copilot 시작하기](https://github.com/skills/getting-started-with-github-copilot) 실습을 먼저 수강하세요.
+> 이 실습은 [GitHub Copilot](https://github.com/features/copilot)에 대한 기본 지식을 전제로 합니다. 익숙하지 않다면 [Copilot 시작하기](https://github.com/skills-kr/getting-started-with-github-copilot) 실습을 먼저 수강하세요.
 
 실습을 자신의 계정으로 복사한 후, 좋아하는 Octocat(Mona)에게 **약 20초** 정도 첫 번째 레슨을 준비할 시간을 주고 **페이지를 새로고침**하세요.
 

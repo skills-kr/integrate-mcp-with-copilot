@@ -2,7 +2,7 @@
 
 <img width="150" align="right" alt="copilot logo" src="https://github.com/user-attachments/assets/4d22496d-850b-4785-aafe-11cba03cd5f2" />
 
-[GitHub Copilot 시작하기](https://github.com/skills/getting-started-with-github-copilot) 실습에서 학생들이 이벤트에 등록할 수 있는 Mergington 고등학교의 과외 활동 웹사이트를 소개받았습니다.
+[GitHub Copilot 시작하기](https://github.com/skills-kr/getting-started-with-github-copilot) 실습에서 학생들이 이벤트에 등록할 수 있는 Mergington 고등학교의 과외 활동 웹사이트를 소개받았습니다.
 
 그런데 이제 문제가 생겼습니다... 하지만 좋은 문제입니다! 더 많은 선생님들이 이 사이트를 사용하고 싶어합니다! 🎉
 
