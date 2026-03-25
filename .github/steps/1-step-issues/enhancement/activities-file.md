@@ -1,3 +1,3 @@
-# Hard to change activities
+# 활동 변경이 어려움
 
-Teachers are afraid to modify the program since they think they might break it. Move the list of activities out of the python file into a dedicated `activities.json` file.
+선생님들이 프로그램을 수정하면 망가뜨릴까봐 두려워합니다. 활동 목록을 Python 파일에서 별도의 `activities.json` 파일로 옮겨주세요.

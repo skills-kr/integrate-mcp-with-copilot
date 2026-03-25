@@ -1,15 +1,15 @@
-# Add filters
+# 필터 추가
 
-There seems to be no order to the activities. Please fix this.
+활동에 순서가 없는 것 같습니다. 이것 좀 고쳐주세요.
 
-Here are my ideas, maybe in a toolbar above the activity cards.
+제 아이디어입니다. 활동 카드 위에 툴바로 넣으면 좋겠습니다.
 
-- Add some filters, for example by category. If needed, add a field to the JSON.
-- Add options to sort, for example by name or time. If needed, add a date field but leave the textual description version of the time.
-- Add a free text search.
+- 필터를 추가해주세요. 예를 들어 카테고리별로. 필요하면 JSON에 필드를 추가하세요.
+- 정렬 옵션을 추가해주세요. 예를 들어 이름이나 시간별로. 필요하면 날짜 필드를 추가하되 시간의 텍스트 설명 버전은 유지하세요.
+- 자유 텍스트 검색을 추가해주세요.
 
-Obviously, make sure it still looks good on desktop and phone.
+물론, 데스크톱과 폰에서 여전히 보기 좋게 해주세요.
 
 ----- COMMENTS -----
-This will be so useful. We should be proactive and do this before the list gets even longer.
-Let's do it! I would love to help out. I just took a coding class. 🤓
+정말 유용할 거예요. 목록이 더 길어지기 전에 미리 해두면 좋겠습니다.
+해봅시다! 도와드리고 싶어요. 방금 코딩 수업을 들었거든요. 🤓

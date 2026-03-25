@@ -1,8 +1,8 @@
-# Missing School Pride
+# 학교 자부심 표현 부족
 
-The website is blue, but our school colors are white and lime green. Please fix this.
+웹사이트가 파란색인데, 우리 학교 색은 흰색과 라임 그린입니다. 이것 좀 고쳐주세요.
 
-Also, why are none of our mascots on the page?
-Please use the various options from https://octodex.github.com/
+또한, 왜 마스코트가 페이지에 하나도 없나요?
+https://octodex.github.com/ 에서 다양한 옵션을 사용해 주세요.
 
-Oh one more idea, I think it would look cool if the background had various Git-style branch lines slowly animating! That's easy, right?
+아, 하나 더, 배경에 다양한 Git 스타일 브랜치 라인이 천천히 애니메이션되면 멋질 것 같습니다! 쉽죠?

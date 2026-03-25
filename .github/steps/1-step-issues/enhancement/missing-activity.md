@@ -1,22 +1,22 @@
-# 🚨 Missing Activity: GitHub Skills
+# 🚨 누락된 활동: GitHub Skills
 
-The GitHub Skills activity announced by our principal is missing from the school activities signup page.
+교장 선생님이 발표한 GitHub Skills 활동이 학교 활동 등록 페이지에 없습니다.
 
-Yesterday in the school assembly, the principal announced a new partnership with GitHub to teach students practical coding and collaboration skills. However, when I try to sign up for this activity, I can't find it on the website.
+어제 조회에서 교장 선생님이 학생들에게 실용적인 코딩과 협업 기술을 가르치기 위한 GitHub와의 새 파트너십을 발표했습니다. 하지만 이 활동에 등록하려고 하면 웹사이트에서 찾을 수 없습니다.
 
-I can see several other activities, like these, so I think I have access.
+다른 활동들은 보이는데, 접근 권한은 있는 것 같습니다.
 
-- ✅ Chess Club
-- ✅ Programming Class
-- ✅ Gym Class
+- ✅ 체스 클럽
+- ✅ 프로그래밍 수업
+- ✅ 체육 수업
 
-## ⏱️ Timeline
+## ⏱️ 일정
 
-This is time-sensitive as the announcement mentioned registrations would close by the end of this week. Many students are eager to join. It's the first part of our [GitHub Certifications program](https://resources.github.com/learn/certifications/), which will help with college applications.
+발표에서 이번 주 말까지 등록이 마감된다고 했기 때문에 시급합니다. 많은 학생들이 참여를 원합니다. 이것은 대학 지원에 도움이 될 [GitHub 인증 프로그램](https://resources.github.com/learn/certifications/)의 첫 번째 파트입니다.
 
-## 💡 Expected Outcome
+## 💡 예상 결과
 
-The GitHub Skills activity should be added to the system and available for registration like other activities
+GitHub Skills 활동이 시스템에 추가되어 다른 활동처럼 등록할 수 있어야 합니다.
 
 Hewbie C.
-11th Grade Student
+11학년 학생

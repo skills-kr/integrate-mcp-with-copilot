@@ -1,19 +1,18 @@
-# Admin Mode
+# 관리자 모드
 
-## Problem
+## 문제
 
-Students are removing each other to free up space for themselves in the activities.
+학생들이 활동에 자리를 확보하기 위해 서로를 제거하고 있습니다.
 
-## Recommended Solution
+## 권장 솔루션
 
-Add a user icon in the top right. When clicked it shows a login button. When the login button is clicked, it presents a window to enter a username and password.
+오른쪽 상단에 사용자 아이콘을 추가합니다. 클릭하면 로그인 버튼이 나타납니다. 로그인 버튼을 클릭하면 사용자명과 비밀번호를 입력하는 창이 표시됩니다.
+- 선생님(로그인한 사용자)만 학생을 활동에 등록 및 등록 해제할 수 있습니다.
 
-- Only the teachers (logged in) have the ability to register and unregister students to activities.
+- 학생(로그인하지 않은 사용자)은 누가 등록되어 있는지 볼 수만 있습니다.
 
-- The students (not logged in) can still view who is registered.
+- 계정 관리 페이지는 필요하지 않습니다. 선생님에게 비밀번호가 할당됩니다.
 
-- There is no need for an account maintenance page. Teachers will be assigned passwords.
+## 맥락
 
-## Context
-
-Since there is no database yet, please store the teacher usernames and passwords in a `json` file that is checked by the backend.
+아직 데이터베이스가 없으므로, 선생님 사용자명과 비밀번호를 백엔드에서 확인하는 `json` 파일에 저장해 주세요.

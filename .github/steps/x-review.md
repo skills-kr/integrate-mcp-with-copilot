@@ -1,20 +1,20 @@
-## Review
+## 리뷰
 
-_Congratulations, you've completed this exercise and learned how to integrate MCP with GitHub Copilot!_
+_축하합니다, 이 실습을 완료하고 MCP와 GitHub Copilot을 통합하는 방법을 배웠습니다!_
 
 <img src=https://octodex.github.com/images/collabocats.jpg alt=celebrate width=300 align=right>
 
-Here's a recap of what you learned:
+배운 내용을 정리하면:
 
-- **MCP Server Configuration**: Setting up and connecting the GitHub MCP server to Copilot
-- **Agent Mode with MCP**: Using natural language to interact with external services through MCP tools
-- **GitHub Repository Research**: Searching for and analyzing similar projects using MCP capabilities
-- **Issue Management & Implementation**: Triaging, creating, and managing GitHub issues through Copilot, then having Copilot solve issues for you
+- **MCP 서버 구성**: GitHub MCP 서버를 설정하고 Copilot에 연결하기
+- **MCP를 활용한 에이전트 모드**: 자연어를 사용하여 MCP 도구를 통해 외부 서비스와 상호작용하기
+- **GitHub 저장소 조사**: MCP 기능을 사용하여 유사한 프로젝트를 검색하고 분석하기
+- **이슈 관리 및 구현**: Copilot을 통해 GitHub 이슈를 분류, 생성, 관리하고, Copilot이 이슈를 해결하도록 하기
 
-### What's next?
+### 다음 단계
 
-Check out these resources to learn more or get involved:
+더 배우거나 참여하려면 다음 리소스를 확인하세요:
 
-- [Take another GitHub Skills exercise](https://learn.github.com/skills).
-- Learn more about [Model Context Protocol](https://modelcontextprotocol.io/introduction)
-- Explore the [GitHub MCP Registry](https://github.com/mcp) and try out other servers!
+- [다른 GitHub Skills 실습 수강하기](https://learn.github.com/skills).
+- [Model Context Protocol](https://modelcontextprotocol.io/introduction)에 대해 더 알아보기
+- [GitHub MCP 레지스트리](https://github.com/mcp)를 탐색하고 다른 서버를 시도해 보기!
